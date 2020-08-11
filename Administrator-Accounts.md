@@ -4,7 +4,7 @@ Once you’ve finished [installing CKAN](https://github.com/stunnashadez/3220Pro
 
 ## Creating a sysadmin user
 You have to use CKAN’s command line interface to create your first sysadmin user, and it can also be useful to create some test data from the command line. For full documentation of CKAN’s command line interface (including troubleshooting) see [Command Line Interface (CLI)](https://docs.ckan.org/en/latest/maintaining/cli.html).
-![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/Proof%20of%20Concepts/Annotation%202020-08-11%20175136.jpg)
+![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/Proof%20of%20Concepts/Annotation%202020-08-11%20175136.jpg) <br/>
 You have to create your first CKAN sysadmin user from the command line. For example, to create a new user called `seanh` and make him a sysadmin:
 ```
 ckan -c /etc/ckan/default/ckan.ini sysadmin add seanh email=seanh@localhost name=seanh
