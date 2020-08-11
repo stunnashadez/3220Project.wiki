@@ -9,7 +9,7 @@ To make sure that PostgreSQL is installed, simply type this command in terminal 
 sudo -u postgres psql -l
 ```
 After running the previous command, you should see something like picture below. <ins>Note:</ins> This is the screenshot we got after loading the database in it. Yours might not have anything in it. <br/>
-![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/PostgreSQL.jpg)<br/>
+![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/Proof%20of%20Concepts/PostgresSQL.png)<br/>
 Check that the encoding of databases is `UTF8`, if not internationalisation may be a problem. Since changing the encoding of PostgreSQL may mean deleting existing databases, it is suggested that this is fixed before continuing with the CKAN install.
 ```
 sudo -u postgres createuser -S -D -R -P ckan_default
