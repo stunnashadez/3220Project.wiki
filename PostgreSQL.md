@@ -1,4 +1,4 @@
-# Working With The Database
+# Install and configure PostgreSQL
 
 To install PostgreAQL, run the following command on Terminal of your Ubuntu machine:
 ```
