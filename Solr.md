@@ -46,5 +46,6 @@ Check that Solr is running by opening http://localhost:8983/solr/ after restarti
 Finally, change the [solr_url](https://docs.ckan.org/en/2.8/maintaining/configuration.html#solr-url) setting in your [CKAN configuration file](https://docs.ckan.org/en/2.8/maintaining/configuration.html#config-file) (`/etc/ckan/default/production.ini`) to point to your Solr server, for example:
 ```
 solr_url=http://127.0.0.1:8983/solr
-
 ```
+After following the steps, you should be able to see the following screenshot on your browswer:
+![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/Proof%20of%20Concepts/solr.png)
