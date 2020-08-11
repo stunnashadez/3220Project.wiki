@@ -1,4 +1,5 @@
-## Managing Users 
+# Managing Users 
+# Introduction
 Once you’ve finished [installing CKAN](https://github.com/stunnashadez/3220Project/wiki/Getting-Started) and configured [PostgreSQL](https://github.com/stunnashadez/3220Project/wiki/PostgreSQL) and [Solr](https://github.com/stunnashadez/3220Project/wiki/Solr), this section will walk you through getting started with your new CKAN website, including creating a CKAN sysadmin user, some test data, and the basics of configuring your CKAN site.
 
 ## Creating a sysadmin user
