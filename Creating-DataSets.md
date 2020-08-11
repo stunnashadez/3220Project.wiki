@@ -79,4 +79,6 @@ You can now delete the DataStore table with:
 ```
 curl -X POST http://127.0.0.1:5000/api/3/action/datastore_delete -H "Authorization: {YOUR-API-KEY}" -d '{"resource_id": "{RESOURCE-ID}"}'
 ```
+To find out more about the DataStore API, see [The DataStore API](https://docs.ckan.org/en/latest/maintaining/datastore.html#the-datastore-api).
+
 <!--https://docs.ckan.org/en/latest/maintaining/datastore.html-->
