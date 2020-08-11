@@ -35,4 +35,7 @@ An organization **admin** can do everything as **editor** plus:
 
 When a user creates a new organization, they automatically become the first admin of that organization.
 
+After following [Getting Started](https://github.com/stunnashadez/3220Project/wiki/Getting-Started), [ProgreSQL](https://github.com/stunnashadez/3220Project/wiki/PostgreSQL), and [Solr](https://github.com/stunnashadez/3220Project/wiki/Solr), you should see something like this:
+![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/Proof%20of%20Concepts/CKANorganizations.png)
+
 <!--https://docs.ckan.org/en/latest/maintaining/authorization.html-->
