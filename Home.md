@@ -1,3 +1,3 @@
 # Welcome to the 3220 Project Wiki!
 
-Welcome to Wiki page of project which we did for one of our course COMP 3220. Hope this guide will provide you with all the information and answers any questions you may have had prior to coming to our project page. Myself [Ravi Bhagat](https://github.com/bhagatr11), and my team members [Mustafa Khan](https://github.com/stunnashadez), and [Van Minh Ngai](https://github.com/liwaydank123) have worked really hard to finish this project effectively.
+Welcome to Wiki page of project which we did for one of our course COMP 3220. Hope this guide will provide you with all the information and answers any questions you may have had prior to coming to our project page. Myself, [Ravi Bhagat](https://github.com/bhagatr11), and my team members [Mustafa Khan](https://github.com/stunnashadez), and [Van Minh Ngai](https://github.com/liwaydank123) have worked really hard to finish this project effectively.
