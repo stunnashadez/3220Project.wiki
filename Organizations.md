@@ -1,5 +1,5 @@
 # Managing our Organization's Flow
-
+## Introduction 
 CKAN’s authorization system controls which users are allowed to carry out which actions on the site. All actions that users can carry out on a CKAN site are controlled by the authorization system. For example, the authorization system controls who can register new user accounts, delete user accounts, or create, edit and delete datasets, groups and organizations.
 
 Authorization in CKAN can be controlled in four ways:
