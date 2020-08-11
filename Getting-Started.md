@@ -11,7 +11,7 @@ sudo service apache2 restart
 sudo service nginx restart
 ```
 Now, that it is done, voilà, you can go ahead and open your browser and simply type http://localhost which should take you to the page that will look similar to this picture below.
-![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/CKAN%20home%20page.png) <br/><br/>
+![](https://github.com/stunnashadez/3220Project/blob/master/Phase%203/Proof%20of%20Concepts/CKANmain.png) <br/><br/>
 P.S. You can check out the demo of CKAN that they provide on their website. Click [here](https://demo.ckan.org/) to check it out.
 
 <!-- -> key points to mention (in progress)
